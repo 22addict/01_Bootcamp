@@ -1,0 +1,14 @@
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/01_Task/bin/Debug/net10.0/01_Task
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/01_Task/bin/Debug/net10.0/01_Task.deps.json
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/01_Task/bin/Debug/net10.0/01_Task.runtimeconfig.json
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/01_Task/bin/Debug/net10.0/01_Task.dll
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/01_Task/bin/Debug/net10.0/01_Task.pdb
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/01_Task/obj/Debug/net10.0/01_Task.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/01_Task/obj/Debug/net10.0/01_Task.AssemblyInfoInputs.cache
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/01_Task/obj/Debug/net10.0/01_Task.AssemblyInfo.cs
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/01_Task/obj/Debug/net10.0/01_Task.csproj.CoreCompileInputs.cache
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/01_Task/obj/Debug/net10.0/01_Task.dll
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/01_Task/obj/Debug/net10.0/refint/01_Task.dll
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/01_Task/obj/Debug/net10.0/01_Task.pdb
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/01_Task/obj/Debug/net10.0/01_Task.genruntimeconfig.cache
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/01_Task/obj/Debug/net10.0/ref/01_Task.dll
