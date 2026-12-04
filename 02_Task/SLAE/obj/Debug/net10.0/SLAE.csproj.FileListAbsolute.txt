@@ -1,0 +1,15 @@
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/02_Task/SLAE/bin/Debug/net10.0/SLAE
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/02_Task/SLAE/bin/Debug/net10.0/SLAE.deps.json
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/02_Task/SLAE/bin/Debug/net10.0/SLAE.runtimeconfig.json
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/02_Task/SLAE/bin/Debug/net10.0/SLAE.dll
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/02_Task/SLAE/bin/Debug/net10.0/SLAE.pdb
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/02_Task/SLAE/obj/Debug/net10.0/SLAE.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/02_Task/SLAE/obj/Debug/net10.0/SLAE.AssemblyInfoInputs.cache
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/02_Task/SLAE/obj/Debug/net10.0/SLAE.AssemblyInfo.cs
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/02_Task/SLAE/obj/Debug/net10.0/SLAE.csproj.CoreCompileInputs.cache
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/02_Task/SLAE/obj/Debug/net10.0/SLAE.dll
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/02_Task/SLAE/obj/Debug/net10.0/refint/SLAE.dll
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/02_Task/SLAE/obj/Debug/net10.0/SLAE.pdb
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/02_Task/SLAE/obj/Debug/net10.0/SLAE.genruntimeconfig.cache
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/02_Task/SLAE/obj/Debug/net10.0/ref/SLAE.dll
+/mnt/c/Users/addict/Projects/Learning/VScode/Csharp/01_Bootcamp/02_Task/SLAE/obj/Debug/net10.0/SLAE.sourcelink.json
